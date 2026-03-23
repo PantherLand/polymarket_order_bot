@@ -1,0 +1,7 @@
+interface:
+  display_name: "Polymarket Order"
+  short_description: "Preview, place, and cancel Polymarket CLOB orders safely."
+  default_prompt: "Use $polymarket-order to inspect a Polymarket market, preview an order, and only submit it after confirmation."
+
+policy:
+  allow_implicit_invocation: true
